@@ -3,6 +3,7 @@
   "description": "Composer plugin for PHP and Laravel projects that installs Cursor/Claude/Codex rules and agent skills — coding standards, testing, and conventions",
   "license": "MIT",
   "type": "composer-plugin",
+  "abandoned": "pekral/ai-olympus",
   "keywords": [
     "composer-plugin",
     "cursor",

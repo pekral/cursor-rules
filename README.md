@@ -1,4 +1,21 @@
 <p align="center">
+  <a href="https://github.com/pekral/ai-olympus"><img src="https://img.shields.io/badge/status-archived-red?style=for-the-badge" alt="Status: archived"></a>
+  <a href="https://github.com/pekral/ai-olympus"><img src="https://img.shields.io/badge/moved%20to-pekral%2Fai--olympus-blue?style=for-the-badge&logo=github" alt="Moved to pekral/ai-olympus"></a>
+</p>
+
+> [!CAUTION]
+> **This repository is archived and no longer maintained.**
+> Development continues in **[pekral/ai-olympus](https://github.com/pekral/ai-olympus)** — rules, skills, and agents for Claude Code and Codex.
+> The Composer package `pekral/cursor-rules` is abandoned in favour of [`pekral/ai-olympus`](https://packagist.org/packages/pekral/ai-olympus):
+>
+> ```bash
+> composer remove --dev pekral/cursor-rules
+> composer require --dev pekral/ai-olympus
+> ```
+>
+> Issues and pull requests here are no longer accepted. Please open them in [pekral/ai-olympus](https://github.com/pekral/ai-olympus).
+
+<p align="center">
   <img src="assets/logo.png" alt="Cursor rules" width="280">
 </p>
 
